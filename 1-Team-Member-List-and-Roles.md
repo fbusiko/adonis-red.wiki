@@ -5,5 +5,4 @@ I will be working on the software aspect of the project, this includes handling 
 I will be working on integrating the hardware together, such as wiring and writing the firmware for the GPS and LoraWan radio module. This includes retrieving the GPS information from the radio module via I2C, and sending it to the LoraWan over SPI, which will be sent to the *gateway* via radio transmissions. The information from the other end will then be used in the dead reckoning model (managed by Nick). 
 
 # Team Photo
-![](https://github.com/fbusiko/adonis-red/blob/main/wiki_images/184621572_3504530252979838_3880690910917781306_n.png)
-
+![](https://github.com/fbusiko/adonis-red/blob/main/wiki_images/Team_Photo.png)
