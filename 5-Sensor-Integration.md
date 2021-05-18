@@ -1,1 +1,10 @@
-On the mobile node that is being tracked, two sensors will be accessed: the Qwiic GPS sensor and the LSM6DSL accelerometer sensor. These will be accessed over I2C, and the GPS module will return coordinates that can be plotted on a map, and the accelerometer will return the constant velocity and acceleration that will be used in the dead-reckoning calculations.
+## Sensors Used
+* Qwiic GPS sensor
+* LSM6DSL accelerometer sensor
+
+## Type of Data required
+* coordinates that will be plotted on the map
+* constant velocity and acceleration that will be used in the dead-reckoning calculations
+
+## Sensor Integration
+The sensors will be accessed over I2C
