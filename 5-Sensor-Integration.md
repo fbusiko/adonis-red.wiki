@@ -7,5 +7,5 @@
 * RSSI values used for location finding
 
 ## Sensor Integration
-The sensor will be accessed over I2C
-The sensor will be accessed over bluetooth
+* The sensor will be accessed over I2C
+* The sensor will be accessed over bluetooth
