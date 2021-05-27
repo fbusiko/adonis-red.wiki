@@ -1,4 +1,4 @@
-### 1. Be able to track a person using the LoraWan + GPS module
+### 1. Be able to track a person using the GPS module
 When moving, a visual dashboard/coordinate system should be able to show that the module is able to track a person's movements within at least a 300m radius
 ### 2. Able to send data from the LoraWan module to the LoraWan gateway
 The LoraWan module should be able to send movement data/basic information to the LoraWan gateway
